@@ -1,0 +1,7 @@
+data/*.db
+data/*.db-journal
+build/classes/
+*.class
+dist/
+*.zip
+.DS_Store
